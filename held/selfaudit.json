@@ -1,0 +1,19 @@
+{
+ "checked_at": "2026-12-26T10:16:50",
+ "alaska_now": "2026-12-26T10:16",
+ "contradictions": [
+  {
+   "id": "C2",
+   "what": "the page does not name an announcement it is missing",
+   "detail": "4 release(s) the page itself lists are not linked: ['1849456598', '1849331410', '1849014984', '1844150625']",
+   "repair": "rebuild",
+   "repaired": false,
+   "surface": false
+  }
+ ],
+ "open": [],
+ "repaired": [
+  "rebuilt the page"
+ ],
+ "ok": true
+}
